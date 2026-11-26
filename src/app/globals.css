@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-white text-base leading-7 text-gray-800 antialiased;
+  }
+}
+
+@layer components {
+  .site-container {
+    @apply mx-auto w-full max-w-5xl px-4 sm:px-6;
+  }
+
+  .site-page {
+    @apply mx-auto w-full max-w-5xl px-4 py-12 text-gray-800 sm:px-6;
+  }
+
+  .page-title {
+    @apply mb-10 text-2xl font-bold tracking-tight text-primary-900 sm:text-3xl;
+  }
+
+  .section-title {
+    @apply mb-5 border-b border-gray-300 pb-2 text-xl font-bold text-primary-900;
+  }
+
+  .subsection-title {
+    @apply mb-3 text-lg font-semibold text-primary-900;
+  }
+
+  .content-section {
+    @apply mb-12;
+  }
+
+  .body-copy {
+    @apply space-y-4 leading-7 text-gray-700;
+  }
+
+  .link {
+    @apply text-primary-700 underline decoration-primary-300 underline-offset-2 hover:text-primary-900;
+  }
+
+  .empty-note {
+    @apply rounded-md border border-dashed border-gray-300 px-4 py-6 text-center text-sm text-gray-500;
+  }
+
+  .hero-grid {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+}
